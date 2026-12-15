@@ -7,6 +7,7 @@
 | 应用名称 | 包名 | 格式 | 着色 | 强制覆盖 |
 | --- | --- | --- | --- | --- |
 | 知音楼 (Yach) | `com.tal100.yach` | `svg` | `#0066FF` | `true` |
+| 墨墨背单词 (MaiMemo) | `com.maimemo.android.momo` | `svg` | `#333333` | `true` |
 
 ## 在 ColorOSNotifyIcon 中使用
 

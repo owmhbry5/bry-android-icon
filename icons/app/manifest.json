@@ -8,5 +8,15 @@
     "color": "#0066FF",
     "overlay": true,
     "contributors": "owmhbry5"
+  },
+  "com.maimemo.android.momo": {
+    "label": {
+      "en": "MaiMemo",
+      "zh-CN": "墨墨背单词"
+    },
+    "format": "svg",
+    "color": "#333333",
+    "overlay": true,
+    "contributors": "owmhbry5"
   }
 }
