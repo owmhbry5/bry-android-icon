@@ -18,5 +18,15 @@
     "color": "#333333",
     "overlay": true,
     "contributors": "owmhbry5"
+  },
+  "com.xiaoji.egggame": {
+    "label": {
+      "en": "GameHub",
+      "zh-CN": "盖世游戏"
+    },
+    "format": "svg",
+    "color": "#1E2332",
+    "overlay": true,
+    "contributors": "owmhbry5"
   }
 }

@@ -8,6 +8,7 @@
 | --- | --- | --- | --- | --- |
 | 知音楼 (Yach) | `com.tal100.yach` | `svg` | `#0066FF` | `true` |
 | 墨墨背单词 (MaiMemo) | `com.maimemo.android.momo` | `svg` | `#333333` | `true` |
+| 盖世游戏 (GameHub) | `com.xiaoji.egggame` | `svg` | `#1E2332` | `true` |
 
 ## 在 ColorOSNotifyIcon 中使用
 
